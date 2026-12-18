@@ -1,135 +1,20 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="RAHMA — Creative Designer &amp; Digital Product Builder" width="100%"></picture></p>
 
-<img src="./assets/hero.svg" width="100%" alt="Designwithrahma — Creative Developer / Designer" />
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About — personal timeline" width="100%"></picture></p>
 
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Design and development toolkit" width="100%"></picture></p>
 
-[**PORTFOLIO**](https://designwithrahma.io) &nbsp;·&nbsp;
-[**INSTAGRAM**](https://www.instagram.com/designwithrahma) &nbsp;·&nbsp;
-[**GITHUB**](https://github.com/designwithrahma) &nbsp;·&nbsp;
-[**EMAIL**](mailto:rahmathullah5975@gmail.com)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub activity statistics" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Repository language distribution" width="49%"></picture></p>
 
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="GitHub contribution calendar and streak" width="100%"></picture></p>
 
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Selected work" width="100%"></picture></p>
 
-### `rahma@github ~ $ whoami`
+<p align="center"><a href="https://nexplan-designwithrahma.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img src="profile/cards/project-0-light.svg" alt="Nexplan — Local-first personal productivity workspace." width="49%"></picture></a> <a href="https://github.com/designwithrahma/dayform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="Dayform — An offline-first Android task planner." width="49%"></picture></a></p>
 
-> I work between **design and development** — creating visual identities, interfaces, web experiences and experimental digital products with a focus on clarity, interaction and detail.
+<p align="center"><a href="https://github.com/designwithrahma/ideavault"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="IdeaVault — Capture ideas, prompts, methods and notes." width="49%"></picture></a> <a href="https://designwithrahma.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="Portfolio — My creative design and development work." width="49%"></picture></a></p>
 
-```text
-ROLE        Creative Developer / Designer
-FOCUS       Interfaces · Web · Visual Identity
-LOCATION    Batticaloa · Sri Lanka
-MODE        Design × Code × Storytelling
-STATUS      Building
-```
+<p align="center"><a href="https://designwithrahma.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" alt="Portfolio" width="19%"></picture></a> <a href="https://www.instagram.com/designwithrahma/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Instagram" width="19%"></picture></a> <a href="https://www.linkedin.com/in/designwithrahma/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn" width="19%"></picture></a> <a href="https://www.behance.net/designwithrahma"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Behance" width="19%"></picture></a> <a href="mailto:rahmathullah5975@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Email" width="19%"></picture></a></p>
 
-<br>
-
-<img src="./assets/projects.svg" width="100%" alt="Selected work by Designwithrahma" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### `MONO//SHIFT`
-
-A monochrome skill-based web experience built around timing, movement and focused interaction.
-
-**Status:** Shipped  
-**Type:** Web Game / Experiment
-
-[↗ Live](https://monoshift.designwithrahma.io) · [↗ Source](https://github.com/designwithrahma/mono-shift)
-
-</td>
-<td width="50%" valign="top">
-
-### `EchoRoom`
-
-Temporary real-time text rooms without accounts, profiles or permanent chat history.
-
-**Status:** Shipped  
-**Type:** Realtime Web App
-
-[↗ Live](https://echoroom-designwithrahma.vercel.app)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### `DropRoom`
-
-Direct browser-to-browser file transfer using WebRTC. Signaling is used only to establish the connection.
-
-**Status:** Shipped  
-**Type:** Peer-to-Peer Utility
-
-[↗ Live](https://droproom.designwithrahma.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### `Nexplan`
-
-A local-first personal productivity system focused on clarity, next actions and intentional planning.
-
-**Status:** Building  
-**Type:** Productivity System
-
-`active development`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<img src="./assets/stack.svg" width="100%" alt="Design and development stack" />
-
-<br>
-
-### `rahma@github ~ $ ps --creative`
-
-```text
-PID   PROJECT        STATE      SIGNAL
-001   Nexplan        BUILDING   █████████░
-002   MONO//SHIFT    SHIPPED    ██████████
-003   EchoRoom       SHIPPED    ██████████
-004   DropRoom       SHIPPED    ██████████
-```
-
-<br>
-
-### `rahma@github ~ $ ./contributions.sh`
-
-<div align="center">
-
-<img src="./contrib-heatmap.svg" width="100%" alt="Designwithrahma GitHub contribution graph" />
-
-</div>
-
-<br>
-
-### `rahma@github ~ $ ./links.sh`
-
-```text
-portfolio  →  designwithrahma.io
-instagram  →  @designwithrahma
-github     →  @designwithrahma
-email      →  contact me
-```
-
-<div align="center">
-
-**DESIGN × CODE × STORYTELLING**
-
-<sub>Built as a living profile — not a résumé.</sub>
-
-<br><br>
-
-`rahma@github ~ $ _`
-
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Everything up-to-date" width="100%"></picture></p>
+<!-- Generated by profile/render.mjs; edit profile/config.json. -->
