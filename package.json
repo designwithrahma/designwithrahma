@@ -1,0 +1,1 @@
+{"name":"designwithrahma-profile","private":true,"version":"1.0.0","type":"module","engines":{"node":">=22"},"scripts":{"render":"node profile/render.mjs","fetch":"node profile/fetch.mjs","check":"node profile/check.mjs","preview":"node profile/preview.mjs"}}

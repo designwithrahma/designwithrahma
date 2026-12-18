@@ -1,0 +1,205 @@
+{
+  "username": "designwithrahma",
+  "name": "RAHMA",
+  "fullName": "Mohammed Rahmathullah",
+  "role": "Creative Designer & Digital Product Builder",
+  "location": "Kattankudy, Sri Lanka",
+  "tagline": "I think like a designer. I build like a developer.",
+  "about": [
+    {
+      "message": "building digital products for real-world problems",
+      "date": "now"
+    },
+    {
+      "message": "exploring creative development and product design",
+      "date": "currently"
+    },
+    {
+      "message": "building Nexplan, an everyday productivity tool",
+      "date": "2026"
+    },
+    {
+      "message": "studying ICT at NVQ Level 5, VTA Batticaloa",
+      "date": "2026"
+    },
+    {
+      "message": "merging visual design with software development",
+      "date": "ongoing"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Figma",
+      "symbol": "F",
+      "color": "#F24E1E",
+      "group": "DESIGN"
+    },
+    {
+      "name": "Photoshop",
+      "symbol": "Ps",
+      "color": "#31A8FF",
+      "group": "DESIGN"
+    },
+    {
+      "name": "Illustrator",
+      "symbol": "Ai",
+      "color": "#FF9A00",
+      "group": "DESIGN"
+    },
+    {
+      "name": "After Effects",
+      "symbol": "Ae",
+      "color": "#A999FF",
+      "group": "DESIGN"
+    },
+    {
+      "name": "HTML",
+      "symbol": "<>",
+      "color": "#E34F26",
+      "group": "WEB"
+    },
+    {
+      "name": "CSS",
+      "symbol": "#",
+      "color": "#4389E8",
+      "group": "WEB"
+    },
+    {
+      "name": "JavaScript",
+      "symbol": "JS",
+      "color": "#EABF32",
+      "group": "WEB"
+    },
+    {
+      "name": "TypeScript",
+      "symbol": "TS",
+      "color": "#3178C6",
+      "group": "WEB"
+    },
+    {
+      "name": "React",
+      "symbol": "R",
+      "color": "#52C9DE",
+      "group": "WEB"
+    },
+    {
+      "name": "Next.js",
+      "symbol": "N",
+      "color": "#8B8B8B",
+      "group": "WEB"
+    },
+    {
+      "name": "PHP",
+      "symbol": "php",
+      "color": "#8C8FC5",
+      "group": "WEB"
+    },
+    {
+      "name": "MySQL",
+      "symbol": "SQL",
+      "color": "#4689A7",
+      "group": "DATA"
+    },
+    {
+      "name": "Kotlin",
+      "symbol": "K",
+      "color": "#A77BFF",
+      "group": "MOBILE"
+    },
+    {
+      "name": "Android",
+      "symbol": "A",
+      "color": "#46AD76",
+      "group": "MOBILE"
+    },
+    {
+      "name": "Git",
+      "symbol": "git",
+      "color": "#F05032",
+      "group": "TOOLS"
+    },
+    {
+      "name": "Vercel",
+      "symbol": "V",
+      "color": "#8B8B8B",
+      "group": "TOOLS"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Nexplan",
+      "url": "https://nexplan-designwithrahma.vercel.app/",
+      "description": "Local-first personal productivity workspace.",
+      "language": "TypeScript",
+      "color": "#3178C6",
+      "tags": [
+        "Productivity",
+        "Web app"
+      ],
+      "cta": "Live demo"
+    },
+    {
+      "name": "Dayform",
+      "url": "https://github.com/designwithrahma/dayform",
+      "description": "An offline-first Android task planner.",
+      "language": "Kotlin",
+      "color": "#A77BFF",
+      "tags": [
+        "Android",
+        "Offline-first"
+      ],
+      "cta": "Repository"
+    },
+    {
+      "name": "IdeaVault",
+      "url": "https://github.com/designwithrahma/ideavault",
+      "description": "Capture ideas, prompts, methods and notes.",
+      "language": "Kotlin",
+      "color": "#A77BFF",
+      "tags": [
+        "Android",
+        "Ideas"
+      ],
+      "cta": "Repository"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://designwithrahma.co/",
+      "description": "My creative design and development work.",
+      "language": "TypeScript",
+      "color": "#3178C6",
+      "tags": [
+        "Design",
+        "Development"
+      ],
+      "cta": "Website"
+    }
+  ],
+  "links": [
+    {
+      "name": "Portfolio",
+      "symbol": "WEB",
+      "url": "https://designwithrahma.co/"
+    },
+    {
+      "name": "Instagram",
+      "symbol": "IG",
+      "url": "https://www.instagram.com/designwithrahma/"
+    },
+    {
+      "name": "LinkedIn",
+      "symbol": "in",
+      "url": "https://www.linkedin.com/in/designwithrahma/"
+    },
+    {
+      "name": "Behance",
+      "symbol": "Be",
+      "url": "https://www.behance.net/designwithrahma"
+    },
+    {
+      "name": "Email",
+      "symbol": "@",
+      "url": "mailto:rahmathullah5975@gmail.com"
+    }
+  ]
+}
